@@ -1,0 +1,33 @@
+export const theme = {
+  name: 'Golden Hour',
+  width: 1920,
+  height: 1080,
+  fps: 30,
+  durationSeconds: 215.61,
+  colors: {
+    skyDeep: '#2A120A',
+    skyMid: '#7C2D12',
+    skyWarm: '#D97706',
+    skyGold: '#F59E0B',
+    sunGlow: '#FDE68A',
+    accentRed: '#B91C1C',
+    accentRedDark: '#7F1D1D',
+    creamCard: '#FFF8EB',
+    creamBorder: '#E7D3B1',
+    ink: '#1C1917',
+    inkMuted: '#57534E',
+    captionText: '#FFFFFF',
+    captionHighlight: '#FACC15',
+    captionStroke: '#1A0F0A',
+    tealSoft: '#0F766E',
+    greenStamp: '#15803D',
+  },
+  fonts: {
+    bengali: '"Hind Siliguri", "Noto Sans Bengali", sans-serif',
+  },
+  spring: {
+    snappy: {damping: 14, stiffness: 160, mass: 0.9},
+    smooth: {damping: 18, stiffness: 110, mass: 1},
+    heavy: {damping: 16, stiffness: 90, mass: 1.3},
+  },
+} as const;
